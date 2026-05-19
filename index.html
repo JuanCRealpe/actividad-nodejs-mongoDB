@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nodejs y mongoDB</title>
+</head>
+<body>
+    <h1>
+        Actividad sobre nodeJS y mongoDB
+    </h1>
+    <h2>
+        ¿Que es nodeJS?
+    </h2>
+    <p>
+        Node.js es un entorno de ejecución para JavaScript construido sobre el motor V8 de Google Chrome. Permite ejecutar JavaScript fuera del navegador, principalmente en servidores.
+        Antes de Node.js, JavaScript se usaba casi exclusivamente en frontend. Node permitió usar el mismo lenguaje tanto en cliente como en servidor.
+    </p>
+    <h3>
+        caracteristicas
+    </h3>
+    <ul>
+        <li>
+            Basado en JavaScript
+        </li>
+        <li>
+            Arquitectura orientada a eventos
+        </li>
+        <li>
+            No bloqueante (asíncrono)
+        </li>
+        <li>
+            Muy eficiente para aplicaciones concurrentes
+        </li>
+        <li>
+            Gran ecosistema de paquetes mediante NPM
+        </li>
+        <li>
+            Multiplataforma (Windows, Linux, macOS)
+        </li>
+    </ul>
+    <span>
+        nodeJS fue creado por Ryan Dahl en 2009 e introdujo:
+    </span>
+    <ul>
+        <li>
+            Un solo hilo principal
+        </li>
+        <li>
+            Event Loop
+        </li>
+        <li>
+            Operaciones asíncronas
+        </li>
+        <li>
+            Manejo eficiente de miles de conexiones simultáneas
+        </li>
+    </ul>
+    <h3>
+        Arquitectura interna de Node.js
+    </h3>
+    <span>
+        node usa el motor v8 de Chrome y sus funciones son:
+    </span>
+    <ul>
+        <li>
+            Compila JavaScript a código máquina
+        </li>
+        <li>
+            Optimiza ejecución
+        </li>
+        <li>
+            Maneja memoria
+        </li>
+        <li>
+            Garbage Collector
+        </li>
+    </ul>
+    <h3>
+        Event Loop
+    </h3>
+    <span>
+        Es el corazon de nodeJS. En lugar de crear un hilo por usuario, node trabaja de la siguiente manera:
+    </span>
+    <ol>
+        <li>
+            Recibe tareas
+        </li>
+        <li>
+            Las delega al sistema operativo o libuv
+        </li>
+        <li>
+            Continúa ejecutando otras tareas
+        </li>
+        <li>
+            Cuando terminan, procesa callbacks
+        </li>
+    </ol>
+    <h3>
+        ¿Qué es libuv?
+    </h3>
+    <span>
+        biblioteca escrita en C. la cual es responsable de:
+    </span>
+    <ul>
+        <li>
+            Event Loop
+        </li>
+        <li>
+            Manejo de hilos internos
+        </li>
+        <li>
+            Operaciones async
+        </li>
+        <li>
+            Red
+        </li>
+        <li>
+            File system
+        </li>
+    </ul>
+    <span>
+        Aunque Node usa un hilo principal, internamente puede usar un Thread Pool.
+    </span>
+    <h3>
+        Event Loop detallado
+    </h3>
+    <span>
+        posee las siguientes fases:
+    </span>
+    <ol>
+        <li>
+            Timers
+        </li>
+        <li>
+            Pending callbacks
+        </li>
+        <li>
+            Idle/prepare
+        </li>
+        <li>
+            Poll
+        </li>
+        <li>
+            Check
+        </li>
+        <li>
+            Close callbacks
+        </li>
+    </ol>
+    <h3>
+        Call Stack
+    </h3>
+    <span>
+        Lugar donde se ejecutan funciones. la pila:
+    </span>
+    <ul>
+        <li>
+            a()
+        </li>
+        <li>
+            b()
+        </li>
+        <li>
+            console.log()
+        </li>
+        <span>
+            En el ejemplo realizado se puede ver cómo una función puede llamar otra función.
+            Eso se conoce como “invocar” o “llamar” funciones.
+        </span>
+    </ul>
+    <h3>
+        Callback Queue
+    </h3>
+    <span>
+        Cola donde esperan callbacks async.
+    </span>
+    <h3>
+        Módulos en Node.js
+    </h3>
+    <span>
+        Node usa módulos para organizar código.
+    </span>
+    <h4>
+        CommonJS
+    </h4>
+    <p>
+        CommonJS es un sistema de módulos usado principalmente en Node.js para dividir el código en archivos y poder importar/exportar funciones, variables u objetos.
+    </p>
+    <h4>
+        ES modules (ESM)
+    </h4>
+    <p>
+        ECMAScript Modules (ES Modules o ESM) es el sistema moderno de módulos de JavaScript. Sirve para importar y exportar código entre archivos, igual que CommonJS, pero usando una sintaxis más moderna.
+    </p>
+    <h3>
+        Comando NPM
+    </h3>
+    <span>
+        significa Node Package Manager, npm es el administrador de paquetes de Node.js. sirve para:
+    </span>
+    <ul>
+        <li>
+            Instalar librerías: Express, React, Axios, Nodemon (se guardan en node_modules)
+        </li>
+        <li>
+            Crear proyectos
+        </li>
+        <li>
+            Ejecutar scripts
+        </li>
+        <li>
+            Manejar dependencias
+        </li>
+    </ul>
+    <span>
+        una de las mas comunes es npm install express, para instalar express o npm init -y para crear package.json
+    </span>
+    <h3>
+        ¿Que es express y como se usa?
+    </h3>
+    <p>
+        Express es un framework de Node.js para crear servidores y APIs de forma más fácil. Sin Express, hacer un servidor en JavaScript es más complicado. Express simplifica rutas, peticiones y respuestas.
+    </p>
+    <h4>
+        ¿Para qué se usa Express?
+    </h4>
+    <ul>
+        <li>
+            APIs
+        </li>
+        <li>
+            Backend web
+        </li>
+        <li>
+            Login
+        </li>
+        <li>
+            Bases de datos
+        </li>
+        <li>
+            Servidores
+        </li>
+        <li>
+            Servidores
+        </li>
+        <li>
+            Apps con Vue.js
+        </li>
+    </ul>
+    <h3>
+        que es el package.json
+    </h3>
+    <p>
+        package.json es el archivo que describe y configura un proyecto de Node.js. Es como la “hoja de información” del proyecto. sirve para guardar:
+    </p>
+    <ul>
+        <li>
+            Nombre del proyecto
+        </li>
+        <li>
+            Versión
+        </li>
+        <li>
+            Librerías instaladas
+        </li>
+        <li>
+            Scripts/comandos
+        </li>
+        <li>
+            Configuración del proyecto
+        </li>
+    </ul>
+    <span>
+        este archivo es importante porque otra persona puede descargar tu proyecto y ejecutar: <br>
+        npm intall y se instalarán automáticamente todas las dependencias necesarias.
+    </span>
+    <h3>
+        bases de datos no relacionales (NoSQL)
+    </h3>
+    <span>
+        Son bases de datos que no usan el modelo tradicional de tablas como MySQL o PostgreSQL. osea que los datos son mas flexibles y varios JSON no necesitan tener la misma estructura
+    </span>
+    <h4>
+        Características principales
+    </h4>
+    <ul>
+        <li>
+            No requieren un esquema fijo (estructura rígida)
+
+
+        </li>
+        <li>
+            Son más flexibles para manejar grandes volúmenes de datos
+        </li>
+        <li>
+            Escalan mejor en sistemas grandes (como apps web, redes sociales, etc.)
+        </li>
+        <li>
+            Permiten almacenar datos no estructurados o semiestructurados
+        </li>
+    </ul>
+    <h3>
+        Tipos de bases de datos NoSQL
+    </h3>
+    <ul>
+        <li>
+            <h4>
+            Documentales
+            </h4>
+            <span>
+                Guardan datos en formato tipo JSON <br>
+                Ejemplo: MongoDB
+            </span>
+        </li>
+        <li>
+            <h4>
+                Clave-Valor
+            </h4>
+            <span>
+                Cada dato tiene una clave y un valor <br>
+                Ejemplo: Redis
+            </span> 
+        </li>
+        <li>
+            <h4>
+                Columnas
+            </h4>
+            <span>
+                Organizan datos por columnas en lugar de filas <br>
+                Ejemplo: Cassandra
+            </span>
+        <li>
+            <h4>
+                Grafos
+            </h4>
+            <span>
+                Representan relaciones entre datos <br>
+                Ejemplo: Neo4j
+            </span>
+        </li>
+    </ul>
+    <h4>
+        ¿Para qué se usan?
+    </h4>
+    <ul>
+        <li>
+            Aplicaciones web modernas
+        </li>
+        <li>
+            Redes sociales
+        </li>
+        <li>
+            Big Data
+        </li>
+        <li>
+            Sistemas en tiempo real
+        </li>
+    </ul>
+    <span>
+        Las bases de datos no relacionales son más flexibles y escalables, ideales cuando los datos cambian mucho o son muy grandes.
+    </span>
+    <h3>
+        ¿Qué es MongoDB?
+    </h3>
+    <p>
+        MongoDB es un sistema de base de datos NoSQL que guarda la información en documentos tipo JSON, en lugar de tablas como hacen las bases de datos tradicionales.
+    </p>
+    <span>
+        mongo guarda en documento JSON asi { "nombre": "Juan", "edad": 20 }
+    </span>
+    <h4>
+        ventajas
+    </h4>
+    <ul>
+        <li>
+            ✅ Flexible
+        </li>
+        <li>
+            ✅ Fácil con JavaScript
+        </li>
+        <li>
+            ✅ Muy rápido
+        </li>
+        <li>
+            ✅ Ideal para APIs
+        </li>
+        <li>
+            ✅ Escalable
+        </li>
+        <li>
+            ✅ Popular en desarrollo web
+        </li>
+    </ul>
+        <h4>
+        Con node funciona de la siguiente manera:
+    </h4>
+    <ul>
+        <li>
+            guardar usuarios
+        </li>
+        <li>
+            iniciar sesión
+        </li>
+        <li>
+            guardar productos
+        </li>
+        <li>
+            chats
+        </li>
+        <li>
+            publicaciones
+        </li>
+    </ul>
+    <h3>
+        ¿Que es mongoose?
+    </h3>
+    <p>
+        Mongoose es una librería de JavaScript para trabajar con bases de datos MongoDB desde Node.js de una forma más fácil y organizada. Se usa mucho junto con Express para crear APIs y aplicaciones backend. Mongoose sirve como un “intermediario” entre tu aplicación y MongoDB. te ayuda a:
+    </p>
+    <ul>
+        <li>
+            Crear modelos de datos
+        </li>
+        <li>
+            Validar información
+        </li>
+        <li>
+            Guardar documentos
+        </li>
+        <li>
+            Buscar datos fácilmente
+        </li>
+        <li>
+            Organizar colecciones
+        </li>
+    </ul>
+
+</body>
+</html>
