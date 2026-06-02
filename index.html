@@ -435,6 +435,156 @@
             Organizar colecciones
         </li>
     </ul>
-
+    <h3>
+        ¿Que es una peticion http?
+    </h3>
+    <p>
+        Las peticiones HTTP son mensajes que un cliente (como tu navegador, una app o un programa en Node.js) le envía a un servidor para pedir información o realizar acciones.
+        HTTP significa HyperText Transfer Protocol y es el protocolo principal usado en la web.
+        Cuando entras a una página, haces login o envías un formulario, realmente estás haciendo peticiones HTTP.
+    </p>
+    <h4>
+        ¿Para que sirven?
+    </h4>
+    <ul>
+        <li>
+            Obtener datos
+        </li>
+        <li>
+            Enviar información
+        </li>
+        <li>
+            Actualizar datos
+        </li>
+        <li>
+            Eliminar datos
+        </li>
+        <li>
+            Comunicarse entre frontend y backend
+        </li>
+        <li>
+            Consumir APIs
+        </li>
+    </ul>
+    <h4>
+        Principals metodos http
+    </h4>
+    <ul>
+        <li>
+            <h4>get</h4>
+            <span>
+                Sirve para obtener información.
+            </span>
+        </li>
+        <li>
+            <h4>post</h4>
+            <span>
+                Sirve para enviar o crear datos.
+            </span>
+        </li>
+        <li>
+            <h4>put</h4>
+            <span>
+                Sirve para actualizar completamente un dato.
+            </span>
+        </li>
+        <li>
+            <h4>patch</h4>
+            <span>
+                Sirve para actualizar solo una parte del dato.
+            </span>
+        </li>
+        <li>
+            <h4>delete</h4>
+            <span>
+                Sirve para eliminar datos.
+            </span>
+        </li>
+    </ul>
+    <h4>
+        Contenido del http
+    </h4>
+    <ul>
+        <li>
+            URL: la direccion
+        </li>
+        <li>
+            METODO: get,post,put, etc.
+        </li>
+        <li>
+            HEADERS: información extra como ejemplo: Content-Type: application/json
+        </li>
+        <li>
+            BODY: datos enviados al servidor como por ejemplo un json: {"nombre": "Juan","edad": 20}
+        </li>
+    </ul>
+    <h4>
+        Respueta del servidor
+    </h4>
+    <span>
+        ejemplos:
+    </span>
+    <ul>
+        <li>
+            200 → Todo bien
+        </li>
+        <li>
+            201 → Creado
+        </li>
+        <li>
+            404 → No encontrado
+        </li>
+        <li>
+            500 → Error del servidor
+        </li>
+    </ul>
+    <h3>
+        que es el JWT?
+    </h3>
+    <p>
+        JWT es un token que se usa para autenticar usuarios.
+        Cuando un usuario inicia sesión correctamente, el servidor genera un token y se lo envía al cliente. y un ejemplo de su funcion es de la siguiente manera:
+    </p>
+    <ol>
+        <li>
+            el usuario envia email y clave
+        </li>
+        <li>
+            El backend verifica las credenciales.
+        </li>
+        <li>
+            Si son correctas, genera un JWT
+        </li>
+        <li>
+            El backend responde "token": "eyJhbGciOiJIUzI1NiIs..."
+        </li>
+        <li>
+            En las siguientes peticiones, el cliente envía ese token:
+        </li>
+        <li>
+            El backend verifica que el token sea válido
+        </li>
+    </ol>
+    <h3>
+        que es el CRUD?
+    </h3>
+    <p>
+        CRUD es el conjunto de operaciones básicas que puedes hacer sobre datos:
+    </p>
+    <ul>
+        <li>
+            CREATE: crear tareas 
+        </li>
+        <li>READ: obtener las tareas</li>
+        <li>
+            UPDATE: actualizar las tareas
+        </li>
+        <li>
+            DELETE: eliminar las tareas
+        </li>
+    </ul>
+    <span>
+        Cuando dices que estás haciendo un "CRUD de tareas", significa que puedes crear, consultar, actualizar y eliminar tareas.
+    </span>
 </body>
 </html>

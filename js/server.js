@@ -1,4 +1,4 @@
-// ejemplo de un servidor
+// ejemplo de un servidor abrir en navegador http://localhost:3000
 const express = require("express");
 const server = express();
 
